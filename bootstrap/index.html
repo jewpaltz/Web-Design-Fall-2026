@@ -26,6 +26,30 @@
         min-height: 100vh;
         background-color: #ffffff;
     }
+    .blue-button {
+        width: 150px;
+        height: 50px;
+        background: url(./images/Button1.png);
+        background-size: cover;
+        background-position-y: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #FFFFFF;
+        border: none;
+    }
+
+    .blue-button:hover {
+        background-image: url(./images/Button-hover.png);
+        background-size: cover;
+        background-position-y: center;
+    }
+
+    .blue-button:active {
+        background-image: url(./images/Button-press.png);
+        background-size: cover;
+        background-position-y: center;
+    }
 
     </style>
   </head>
@@ -44,8 +68,17 @@
                 <button type="button" class="btn-close ms-auto" data-bs-dismiss="alert" aria-label="Close"></button>
                 </div>
                 <div class="alert theme-danger" role="alert">
-                <p><b>Oh snap!</b> Change a few things up and try submitting again.</p>
+                <p>
+                  <b>Oh snap!</b> Change a few things up and try submitting again.
+                  <button class="blue-button">
+                    Submit
+                  </button>
+                </p>
+                
                 </div>
+
+
+                
             </div>
             <div class="col">
                 
