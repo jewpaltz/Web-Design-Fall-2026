@@ -56,9 +56,20 @@
             margin-bottom: 150px;
         }
 
+        .fireworks {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
     </style>
 </head>
 <body>
+    <div class="fireworks"></div>
     <div id="main">
         <section class="header" id="top">
             <h1>Project Gallery</h1>
@@ -109,5 +120,7 @@
         </div>
     </div>
     <a id="back-to-top" href="#top">Back to top</a>
+    <script src="https://cdn.jsdelivr.net/npm/fireworks-js@2.x/dist/index.umd.js"></script>
+    <script src="js/fireworks.js"></script>
 </body>
 </html>
